@@ -24,16 +24,20 @@ The glitter of success ofthen hides the dreary desert of ceaseless effort preced
 # Quote from Season 19
 # Quote from Season 20
 # Quote from Season 21
+That little ray of hope you see at the end of the tunner, that is what you need to latch on to :) 
 # Quote from Season 22
 # Quote from Season 23
 # Quote from Season 24
 # Quote from Season 25
 # Quote from Season 26
 # Quote from Season 27
+When life hits you like a ton of bricks,and there is no hope, look inside and find tons of it. 
 # Quote from Season 28
 # Quote from Season 29
+At times, more important than having resources is being resourceful. 
 # Quote from Season 30
 # Quote from Season 31
+The wheels of any economy demand the lubrication of trust and hope. 
 # Quote from Season 32
 # Quote from Season 33
 # Quote from Season 34
