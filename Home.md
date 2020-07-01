@@ -10,14 +10,18 @@ The glitter of success ofthen hides the dreary desert of ceaseless effort preced
 # Quote from Season 5
 # Quote from Season 6
 # Quote from Season 7
+Ability to decide fast can both be a boon or a bane 
 # Quote from Season 8
 # Quote from Season 9
 # Quote from Season 10
+When you develop compassion and empathy for others, every problem finds a human solution.
 # Quote from Season 11
 # Quote from Season 12
 # Quote from Season 13
+the path to righteousness goes through the thorny forest of self-doubt and pain.
 # Quote from Season 14
 # Quote from Season 15
+If your greatest happiness comes from seeing others happy, you are close to attaining self-actualisation. 
 # Quote from Season 16
 # Quote from Season 17
 # Quote from Season 18
