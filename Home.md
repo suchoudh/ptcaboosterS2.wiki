@@ -22,9 +22,10 @@ The glitter of success ofthen hides the dreary desert of ceaseless effort preced
 # Quote from Season 17
 # Quote from Season 18
 # Quote from Season 19
+Every major decision needs 3 elements - courage, foresight and detailed planning.
 # Quote from Season 20
 # Quote from Season 21
-That little ray of hope you see at the end of the tunner, that is what you need to latch on to :) 
+That little ray of hope you see at the end of the tunnel, that is what you need to latch on to :) 
 # Quote from Season 22
 # Quote from Season 23
 # Quote from Season 24
