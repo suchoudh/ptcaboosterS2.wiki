@@ -2,6 +2,12 @@ Welcome to the ptcaboosterS2 wiki!
 This page is to consolidate all the 60 Quotes of the Season 2 
 
 ===
+ Quote from Season 56
+# Quote from Season 57
+# Quote from Season 58
+# Quote from Season 59
+# Quote from Season 60
+
 Quote from Season 1
 Quote from Season 2
 Quote from Season 3
