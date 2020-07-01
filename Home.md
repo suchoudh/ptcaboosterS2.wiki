@@ -1,8 +1,11 @@
 Welcome to the ptcaboosterS2 wiki!
 This page is to consolidate all the 60 Quotes of the Season 2 
 # Quote from Season 1
+HUmans are specks of dust on planet Earth, which is a speck of dust in the Solar System, which is a speck of dust in the Galaxy, which is a speck of dust in the Universe. So live and let live, let compassion define our humanity. 
 # Quote from Season 2
+Alone, we are nothing. Together ,everything.
 # Quote from Season 3
+The glitter of success ofthen hides the dreary desert of ceaseless effort preceding it. 
 # Quote from Season 4
 # Quote from Season 5
 # Quote from Season 6
@@ -58,6 +61,7 @@ This page is to consolidate all the 60 Quotes of the Season 2
 # Quote from Season 56
 # Quote from Season 57
 # Quote from Season 58
+Nothing is more valuable than human spirit to do good.
 # Quote from Season 59
 Those whom we consider weak may be the strongest. 
 
