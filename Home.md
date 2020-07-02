@@ -12,6 +12,7 @@ The glitter of success ofthen hides the dreary desert of ceaseless effort preced
 # Quote from Season 7
 Ability to decide fast can both be a boon or a bane 
 # Quote from Season 8
+Never waste a crisis 
 # Quote from Season 9
 # Quote from Season 10
 When you develop compassion and empathy for others, every problem finds a human solution.
