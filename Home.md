@@ -27,18 +27,24 @@ You are either morally upright, or you are not. There is no middle path.
 # Quote from Season 13
 the path to righteousness goes through the thorny forest of self-doubt and pain.
 # Quote from Season 14
-
+Creativity comes by breaking boundaries and that comes by being bold about new thinking. 
 # Quote from Season 15
 If your greatest happiness comes from seeing others happy, you are close to attaining self-actualisation. 
 # Quote from Season 16
+The real test of character for any leader is only when a crisis strikes - it separates men from boys
 # Quote from Season 17
+When all seems lost, it is the perfect time to look inside yourself, find yourself and develop the inner strength. 
 # Quote from Season 18
+A true leader is one who feels the pain of his people, and lives with them to alleviate the same. 
 # Quote from Season 19
 Every major decision needs 3 elements - courage, foresight and detailed planning.
 # Quote from Season 20
+You stop being human the day you stop feeling and exhibiting empathy for those in difficulties and troubles. 
 # Quote from Season 21
 That little ray of hope you see at the end of the tunnel, that is what you need to latch on to :) 
 # Quote from Season 22
+The best planning forthe  unprecedented is to accept it with grace, and work throught it. 
+
 # Quote from Season 23
 # Quote from Season 24
 # Quote from Season 25
