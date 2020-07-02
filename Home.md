@@ -43,15 +43,19 @@ You stop being human the day you stop feeling and exhibiting empathy for those i
 # Quote from Season 21
 That little ray of hope you see at the end of the tunnel, that is what you need to latch on to :) 
 # Quote from Season 22
-The best planning forthe  unprecedented is to accept it with grace, and work throught it. 
-
+The best planning for the unprecedented is to accept it with grace and work through it. 
 # Quote from Season 23
+when your best plan fails, be ready with the second best; the show must go on come what may. 
 # Quote from Season 24
+Death is the ultimate destination, the goal of life, and that is what makes life so special. 
 # Quote from Season 25
+-- not able to find this -- 
 # Quote from Season 26
+Life's sole motivation can always be 'to live and let live' , to ensure harmony so one is benefited in turn. 
 # Quote from Season 27
 When life hits you like a ton of bricks,and there is no hope, look inside and find tons of it. 
 # Quote from Season 28
+To judge a man's character, throw him in the fire of uncertainty and observe. ( What if you want to know a woman's character) 
 # Quote from Season 29
 At times, more important than having resources is being resourceful. 
 # Quote from Season 30
