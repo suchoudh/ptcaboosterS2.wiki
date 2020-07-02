@@ -59,6 +59,7 @@ To judge a man's character, throw him in the fire of uncertainty and observe. ( 
 # Quote from Season 29
 At times, more important than having resources is being resourceful. 
 # Quote from Season 30
+Solidarity brings compassion and pity, Justice brings rights. 
 # Quote from Season 31
 The wheels of any economy demand the lubrication of trust and hope. 
 # Quote from Season 32
