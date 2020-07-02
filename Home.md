@@ -21,10 +21,13 @@ Even if you are insignificant to many, you are significant to some.
 # Quote from Season 10
 When you develop compassion and empathy for others, every problem finds a human solution.
 # Quote from Season 11
+Confidence breeds tolerance. Diffidence breeds intolerance. 
 # Quote from Season 12
+You are either morally upright, or you are not. There is no middle path. 
 # Quote from Season 13
 the path to righteousness goes through the thorny forest of self-doubt and pain.
 # Quote from Season 14
+
 # Quote from Season 15
 If your greatest happiness comes from seeing others happy, you are close to attaining self-actualisation. 
 # Quote from Season 16
