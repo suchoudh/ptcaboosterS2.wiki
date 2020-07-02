@@ -53,14 +53,23 @@ The wheels of any economy demand the lubrication of trust and hope.
 # Quote from Season 38
 # Quote from Season 39
 # Quote from Season 40
+With the coronavirus, a disease anywhere is a disease everywhere; mankind was never so united. 
 # Quote from Season 41
+A stimulus is only as good as the intention behind it.
 # Quote from Season 42
+Self-dependence works best when its done to be more competitive than the best
 # Quote from Season 43
+Confidence is a function of self-belief, which is a function of solid foundation, which comes from consistent investment in basics.
 # Quote from Season 44
+Helping one human genuinely is more valuable than preaching ten sermons.
 # Quote from Season 45
+Detached involvement can lead to intense output and permanent happiness.
 # Quote from Season 46
+The world now needs more collaboration, not less, as problems are global , not local. 
 # Quote from Season 47
+A cold war is not exactly cold, but hotter than a direct confrontation, because it troubles you for years on end. 
 # Quote from Season 48
+Learn to forgive Learn to forget Learn to Move on
 # Quote from Season 49
 The beauty of an open mind is that it can hold  mutually opposing ideas together, simultaneusly
 # Quote from Season 50
