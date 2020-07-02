@@ -49,7 +49,7 @@ when your best plan fails, be ready with the second best; the show must go on co
 # Quote from Season 24
 Death is the ultimate destination, the goal of life, and that is what makes life so special. 
 # Quote from Season 25
--- not able to find this -- 
+In a complex project taking multiple opinions helps build a better worldview, and helps act decisively 
 # Quote from Season 26
 Life's sole motivation can always be 'to live and let live' , to ensure harmony so one is benefited in turn. 
 # Quote from Season 27
