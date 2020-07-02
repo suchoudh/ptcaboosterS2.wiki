@@ -1,5 +1,6 @@
 Welcome to the ptcaboosterS2 wiki!
-This page is to consolidate all the 60 Quotes of the Season 2 
+This page is to consolidate all the 60 Quotes of the Season 2
+ 
 # Quote from Season 1
 HUmans are specks of dust on planet Earth, which is a speck of dust in the Solar System, which is a speck of dust in the Galaxy, which is a speck of dust in the Universe. So live and let live, let compassion define our humanity. 
 # Quote from Season 2
@@ -63,13 +64,21 @@ Solidarity brings compassion and pity, Justice brings rights.
 # Quote from Season 31
 The wheels of any economy demand the lubrication of trust and hope. 
 # Quote from Season 32
+Authority without responsibility has little meaning. 
 # Quote from Season 33
+Greatest joy is to find what you are best at, and then to chase it   --> ( true words of wisdom I see this myself) 
 # Quote from Season 34
+This too shall pass 
 # Quote from Season 35
+E-Learning is learning with self-discipline, not merely learning over the internet ( Very imp for students in these days) 
 # Quote from Season 36
+Taking charge of your own life is the best gift you can give your parents. 
 # Quote from Season 37
+Wisdome is of little use if hatred rules your mind and heart. 
 # Quote from Season 38
+It takes small effort to turn thoughts to action, so be cautious   ( Understand it more) 
 # Quote from Season 39
+For the finest minds, finding a solution is always time better invested than worrying over the problem. 
 # Quote from Season 40
 With the coronavirus, a disease anywhere is a disease everywhere; mankind was never so united. 
 # Quote from Season 41
