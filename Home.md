@@ -6,14 +6,18 @@ HUmans are specks of dust on planet Earth, which is a speck of dust in the Solar
 Alone, we are nothing. Together ,everything.
 # Quote from Season 3
 The glitter of success ofthen hides the dreary desert of ceaseless effort preceding it. 
-# Quote from Season 4
+# Quote from Season 4 
+When you lose a battle, the right question to ask is not "why me" , but "how" and "what next"
 # Quote from Season 5
+There never was a better time to get bullish on your own potential. 
 # Quote from Season 6
+Happiness is not the destination, but the journey itself. 
 # Quote from Season 7
 Ability to decide fast can both be a boon or a bane 
 # Quote from Season 8
 Never waste a crisis 
 # Quote from Season 9
+Even if you are insignificant to many, you are significant to some. 
 # Quote from Season 10
 When you develop compassion and empathy for others, every problem finds a human solution.
 # Quote from Season 11
