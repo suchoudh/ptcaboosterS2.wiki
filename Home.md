@@ -62,14 +62,23 @@ The wheels of any economy demand the lubrication of trust and hope.
 # Quote from Season 47
 # Quote from Season 48
 # Quote from Season 49
+The beauty of an open mind is that it can hold  mutually opposing ideas together, simultaneusly
 # Quote from Season 50
+Laughter is not just the best medicine, in troubling times it is the only real medicine. 
 # Quote from Season 51
+Megalomaniacs often consider good advice as heresy, and therein lie the seeds of their eventual downfall. 
 # Quote from Season 52
+The shiniest ray of light will arrive at the end of the darkest tunnel. 
 # Quote from Season 53
+The biggest of empires was ultimately built brick by brick, piece by piece , step by step. 
 # Quote from Season 54
+NOthing beats positivity, but positivity laced with realism is the real thing.
 # Quote from Season 55
+If you see the hammer as your biggest strength, then each problem start resembling a nail. 
 # Quote from Season 56
+With a little more compassion, society can improve substantially
 # Quote from Season 57
+Understand your enemy thoroughly before planning to hit hard, for surprises are deadlier than weapons. 
 # Quote from Season 58
 Nothing is more valuable than human spirit to do good.
 # Quote from Season 59
