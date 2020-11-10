@@ -1,6 +1,7 @@
 Welcome to the ptcaboosterS2 wiki!
 This page is to consolidate all the 60 Quotes of the Season 2
- 
+ [[test]] [[CAboosterPremium2020]]
+
 # Quote from Season 1
 HUmans are specks of dust on planet Earth, which is a speck of dust in the Solar System, which is a speck of dust in the Galaxy, which is a speck of dust in the Universe. So live and let live, let compassion define our humanity. 
 # Quote from Season 2
